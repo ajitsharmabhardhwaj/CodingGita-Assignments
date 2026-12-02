@@ -331,3 +331,108 @@
 // console.log(profile.name)
 
 // section-8
+
+// Question-1
+// const object = {
+//     arr : ["Lakshya",225,true]
+// }
+// console.log(object.arr[1])
+
+// Question-2
+// const student = {
+//     profile : {
+//         name : "Antim",
+//         class : 12,
+//         rollNo :  14
+//     }
+// }
+// console.log(student.profile.name)
+
+// Question-3
+// const product = {
+//     color : ["Red","Pink","Green"],
+//     manufacturer : {
+//         productBy : "Doms",
+//         date : "12/12/25",
+//     }
+// }
+// console.log(product.color[1])
+// console.log(product.manufacturer.date)
+
+// Question-4
+// const profile = {
+//     name : "Antim",
+//     age : 20,
+//     profileInfo : function(){
+//         return "Hello My name is "+this.name+". I am "+this.age+" year old."
+//     } 
+// }
+
+// console.log(profile.profileInfo())
+
+// Question-5
+
+// const object = {
+//     string : "Hello Everyone",
+//     number : 15236,
+//     nestedObject : {
+//         name : "Antim",
+//         age : 20
+//     },
+//     array : ["Lakshman",11236,true],
+//     objectInfo : function(){
+//         return this.string+" is a string"+this.number+" is a number "+this.nestedObject+"is a nested object"+this.array+" is array."
+//     }
+// }
+// console.log(object.string)
+// console.log(object.number)
+// console.log(object.nestedObject)
+// console.log(object.array)
+// console.log(object.objectInfo())
+
+// section-9
+
+// Question-1
+// const object = {
+//     message : function(){
+//         return "Hello Everyone"
+//     }
+// }
+// console.log(object.message())
+
+// Question-2
+// const student = {
+//     name : "Antim",
+//     studentInfo : function(){
+//         return this.name+" is my name "
+//     }
+// }
+// console.log(student.studentInfo())
+
+// Question-3
+// const student = {
+//     name : "Lakshya",
+//     marks : 225,
+//     getDetails : function(){
+//         return this.name+" is my name. my marks is "+this.marks 
+//     }
+// }
+// console.log(student.getDetails())
+
+// Question-4
+// const student = {
+//     marks : 30,
+//     result : function(){
+//         if(this.marks>=40){
+//             return "Pass" 
+//         }else{
+//             return "Fail"
+//         }
+//     }
+// }
+// console.log(student.result())
+
+// Question-5
+
+
+
