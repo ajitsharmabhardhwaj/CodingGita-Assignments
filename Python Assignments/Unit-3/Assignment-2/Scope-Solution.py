@@ -222,4 +222,141 @@
 # total=visitor_count
 
 # Question-23
+# Question-22
+# visitor_count = 0
+# def record_visit():
+#     global visitor_count
+#     visitor_count += 1
+#     print("Vissitor Count: ",visitor_count)
 
+# record_visit()
+# record_visit()
+# record_visit()
+# record_visit()
+# record_visit()
+# print("Total number of visitor:", visitor_count)
+
+# Question-23
+# total_amount = 0
+# def add_item(price):
+#     global total_amount
+#     total_amount+=price
+#     print("Total Amount",total_amount)
+
+# add_item(100)
+# add_item(100)
+# add_item(100)
+# add_item(100)
+
+# print("Total",total_amount)
+
+# Question-25
+
+# def find_largest(num1,num2,num3):
+#     if num1>num2 and num1>num3:
+#         print("Greater num is ", num1)
+#     elif num2>num1 and num2>num3:
+#         print("Greater num is ", num2)
+#     else:
+#         print("Greater num is ", num3)
+
+# find_largest(5,6,9)
+# find_largest(15,6,9)
+# find_largest(5,6,2)
+
+# Question-26
+
+# def calculate_salary(basic_salary):
+#     Hra = basic_salary*(20//100)
+#     travel = basic_salary//10
+#     total = basic_salary+Hra+travel
+#     print("Total salary",total)
+
+# calculate_salary(50000)
+# calculate_salary(65000)
+# calculate_salary(85000)
+
+# Question-27
+# attempt_count = 0
+# def record_attempt():
+#     global attempt_count
+#     attempt_count+=1
+#     print("Total attempt:", attempt_count)
+# record_attempt()
+# record_attempt()
+# record_attempt()
+# record_attempt()
+# print("total attempt",attempt_count)
+
+# # Question-28
+# def local_system():
+#     user_name = "Antim"
+#     password = "Antim@24012007"
+#     def check_credentials(user_name,password):
+        
+#         if user_name == "Antim" and password == "Antim@24012007":
+#             print("Login successful")
+#         else:
+#             print("Invalid username or password")
+#         # print(check_credentials())
+
+#     check_credentials("laskhya","12345")
+#     check_credentials("ewcfe","cweww")
+#     check_credentials("Antim","Antim@24012007")
+
+
+# local_system()
+
+# Question-29
+# def bank_account():
+#     balance = 2500
+#     deposite = 2500
+#     def show_balance():
+#         # nonlocal balance
+#         print(balance)
+#     show_balance()
+#     total = balance+deposite
+#     print(total)
+# bank_account()
+
+
+# Question-31
+
+# def analyze_student(name,marks1,marks2,marks3):
+#     def calculate_total():
+#         total = marks1+marks2+marks3
+#         print("Total: ",total)
+#         return total
+#     calculate_total()
+#     def calculate_average():
+#         avg = (marks1+marks2+marks3)//3
+#         print("Average",avg)
+#         return avg
+#     calculate_average()
+#     def display_report():
+#         print("Name: ",name)
+#         print("Total: ",marks1+marks2+marks3)
+#         print("Average: ",(marks1+marks2+marks3)//3)
+#     display_report()
+# analyze_student("lakshya",50,50,50,)
+
+# Question-32
+# def digital_wallet():
+#     balance = 5000
+#     def add_money(amount):
+#         nonlocal balance
+#         balance+=amount
+#         print("Add amount: ",balance)
+#     def spend_money(amount):
+#         nonlocal balance
+#         balance-=amount
+#         print("Spend balace", balance)
+#     def show_balance():
+#         nonlocal balance
+#         print(balance)
+#     add_money(2000)
+#     spend_money(3000)
+#     add_money(1000)
+#     spend_money(2000)
+#     show_balance()
+# digital_wallet()
