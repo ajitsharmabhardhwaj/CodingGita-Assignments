@@ -432,7 +432,85 @@
 // }
 // console.log(student.result())
 
+// section-10
+
+// Question-1
+// const object = {
+//     name : "Lakshya",
+//     number : 126,
+//     address : "safidon",
+//     pin : 126112
+// }
+// for(const key in object){
+//     console.log(key)
+// }
+
+// Question-2
+// const object = {
+//     name : "Lakshya",
+//     number : 126,
+//     address : "safidon",
+//     pin : 126112
+// }
+// for(const key in object){
+//     console.log(object[key])
+// }
+
+// Question-3
+// const object = {
+//     name : "Lakshya",
+//     number : 126,
+//     address : "safidon",
+//     pin : 126112
+// }
+// for(const key in object){
+//     console.log(key,":",object[key])
+// }
+
+// Question-4
+// const object = {
+//     name : "Lakshya",
+//     number : 126,
+//     address : "safidon",
+//     pin : 126112
+// }
+// let count = 0
+// for(const key in object){
+//     count+=1
+// }
+// console.log(count)
+
 // Question-5
+// const object = {
+//     name : "Lakshya",
+//     number : 126,
+//     address : "safidon",
+//     pin : 126112
+// }
+// for(const key in object){
+//     console.log(object[key].number)
+//     console.log(object[key].pin)
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
