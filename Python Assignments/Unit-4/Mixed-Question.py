@@ -322,8 +322,23 @@
 # else:
 #     print("Not found")
 
-# Question-39
+# Question-40
 # profile = {'name': 'Sumit', 'age': 19}
 # profile.setdefault('city',"kalol")
 # print(profile)
 
+# # Question-41
+# info  = {'name': 'Aman', 'age': 19, 'address': {'city': 'Delhi'}}
+# info2=info.copy()
+# info2['age']=22
+# print(info2)
+# print(info)
+
+# Question-42
+# info={}
+# num = int(input("how many Time run?: "))
+# for i in range(0,num):
+#     key = input("Enter Key: ")
+#     value = input("Enter Value: ")
+#     info[key]=value
+# for key,value in info
